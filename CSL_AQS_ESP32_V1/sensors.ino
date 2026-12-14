@@ -1,5 +1,5 @@
-#include <Adafruit_Sensor.h>
 #include <Adafruit_BME280.h>
+#include <Adafruit_Sensor.h>
 #include <SensirionI2CSen5x.h> 
 #include "SparkFun_SCD4x_Arduino_Library.h"
 

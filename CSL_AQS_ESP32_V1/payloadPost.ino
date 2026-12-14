@@ -68,6 +68,7 @@ WiFiClientSecure client;
 void initializeClient() {
   client.setCACert(test_root_ca);
 }
+
 void doPost(String outstr) {
 
   String payload = outstr + POST_PAYLOAD;
