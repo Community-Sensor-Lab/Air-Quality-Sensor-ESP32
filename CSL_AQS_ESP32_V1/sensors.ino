@@ -11,8 +11,9 @@ Adafruit_BME280 bme;
 //SCD30 CO2sensor;
 SCD4x CO2sensor(SCD4x_SENSOR_SCD41);
 
-/* BME280 TEMP, PRESS, RH BOARD FROM ADAFRUIT USING 'Adafruit_BME280.h' */
-
+/******************
+ BME280 TEMP, PRESS, RH BOARD FROM ADAFRUIT USING 'Adafruit_BME280.h' 
+ ********************/
 void initializeBME() {
   Serial.print("Starting BME280 TPRH...\t\t");
   // You can also pass in a Wire library object like &Wire2
@@ -37,7 +38,9 @@ String readBME() {
   return bmeString;
 }
 
-/* SCD41 CO2 SENSOR FROM SENSIRION USING "SparkFun_SCD4x_Arduino_Library.h"*/
+/**************************
+ SCD41 CO2 SENSOR FROM SENSIRION USING "SparkFun_SCD4x_Arduino_Library.h"
+ ***************************/
 void initializeSCD41() {
   Serial.print("Starting SCD41 CO2...\t\t");
   const char* msg;
@@ -55,28 +58,7 @@ void initializeSCD41() {
   display.println(msg);
   display.display();
 }
-// void initializeSCD41() {
-//   Serial.print("Starting SCD41 CO2...\t\t");
-//   //mySensor.enableDebugging(); // Uncomment this line to get helpful debug messages on Serial
-//   if (CO2sensor.begin(false, false, false) == false)  // measBegin, autoCal, skipStopPeriodicMeasurements i.e. Do not start periodic measurements
-//   {
-//     Serial.println("SCD41 sensor not detected");
-//     display.println("SCD41 sensor not detected");
-//     display.display();
-//   }
-//   if (!CO2sensor.measureSingleShot()) {
-//     Serial.println("SCD41 measureSingleShot failed");
-//     display.println("SCD41 measureSingleShot failed");
-//     display.display();
-//   } else
-//     Serial.println("SCD41 connected");
-//   display.println("SCD41 connected");
-//   display.display();
-// }
 
-/***********************
- SCD41 CO2 Sensor
-************************/
 #define SCD41_MAX_ATTEMPTS  3
 #define SCD41_MEASURE_MS    5000UL  // single-shot measurement time
 #define SCD41_TIMEOUT_MS    8000UL  // per attempt, including the 5 s above
