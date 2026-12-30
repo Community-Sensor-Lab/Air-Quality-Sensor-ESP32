@@ -25,7 +25,7 @@ Payload example:
 /**********************************************************************************
  *  Set sheet headers 
  **********************************************************************************/
-const SS = SpreadsheetApp.openById('172BlClE_253A8y1HiMwq-t8mU_OICfm5xS5gE3dTORM'); // 'test sheet'
+const SS = SpreadsheetApp.openById('yourgooglesheetid'); // 'test sheet'
 const sheet = SS.getSheetByName('Sheet1');// String payload = "{\"command\":\"appendRow\",\"sheet_name\":\"Sheet1\",\"values\":" + "\"" + outstr + "\"}"
 
 /********************************************
